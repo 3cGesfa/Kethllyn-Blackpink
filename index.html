@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BLACKPINK - Fãs</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header>
+    <h1>BLACKPINK</h1>
+    <nav aria-label="Navegação principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#membros">Membros</a></li>
+        <li><a href="#musicas">Músicas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre o Grupo</h2>
+      <p>BLACKPINK é um girl group sul-coreano formado em 2016 pela YG Entertainment. O grupo é composto por Jisoo, Jennie, Rosé e Lisa.</p>
+      <figure>
+        <img src="https://lorena.r7.com/wp-content/uploads/2025/05/post_74884.jpeg" alt="Blackpink em uma performance de 'Kill This Love'" />
+        <figcaption>BLACKPINK durante apresentação de 'Kill This Love'.</figcaption>
+      </figure>
+    </section>
+
+    <section id="membros" aria-labelledby="titulo-membros">
+      <h2 id="titulo-membros">Membros</h2>
+      <div class="membro-lista">
+        <article class="membro" aria-label="Integrante Jisoo">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/210928_Jisoo.jpg/250px-210928_Jisoo.jpg" alt="Foto de Jisoo sorrindo"/>
+          <h3>Jisoo</h3>
+        </article>
+
+        <article class="membro" aria-label="Integrante Jennie">
+          <img src="https://p2.trrsf.com/image/fget/cf/1200/1200/middle/images.terra.com/2024/08/06/1747867667-jennie-do-blackpink-registra-e-adota-novo-nome-artistico.jpg" alt="Foto de Jennie com roupa preta"/>
+          <h3>Jennie</h3>
+        </article>
+
+        <article class="membro" aria-label="Integrante Rosé">
+          <img src="https://i.scdn.co/image/ab67616d00001e02d890cfcc7d4c9157fac9defc" alt="Foto de Rosé cantando"/>
+          <h3>Rosé</h3>
+        </article>
+
+        <article class="membro" aria-label="Integrante Lisa">
+          <img src="https://ofuxico.com.br/img/upload/noticias/2021/05/06/lisa-do-blackpink-em-selfie_402839_36.jpg" alt="Foto de Lisa dançando"/>
+          <h3>Lisa</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="musicas" aria-labelledby="titulo-musicas">
+      <h2 id="titulo-musicas">Músicas Populares</h2>
+      <ul id="lista-musicas" aria-live="polite">
+        <!-- preenchido por JS -->
+      </ul>
+      <button id="btn-carregar" aria-label="Carregar músicas populares do BLACKPINK">Carregar músicas</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 - Fandom BLINK ❤️ | Site criado para fins educativos.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
